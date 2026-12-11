@@ -1,0 +1,17 @@
+{
+  "name": "foodloop-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Express backend API for FoodLoop food donation and redistribution platform",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0"
+  }
+}
