@@ -156,7 +156,7 @@ BEGIN
 
   IF v_available_capacity < v_donation_record.quantity_meals THEN
     RAISE EXCEPTION 'Insufficient NGO meal capacity (available: %, required: %).',
-      pg_catalog.greatest(v_available_capacity, 0), v_donation_record.quantity_meals;
+      GREATEST(v_available_capacity, 0), v_donation_record.quantity_meals;
   END IF;
 
   -- 7. Validate existing match state before upsert (only 'suggested' or new row allowed)
